@@ -1,0 +1,12 @@
+.block {
+    width: 100px;
+    height: 100px;
+    background-color: #ccc;
+    padding: 10px;
+    margin: 10px;
+    display: grid;
+}
+
+body {
+        background: #f5f2ec;
+}
